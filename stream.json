@@ -1,0 +1,49 @@
+{
+"streams":
+  [
+    {
+      "title":"TVJ",
+      "video":"Updating Link"
+    },
+    {
+      "title":"Hallmark Movies",
+      "video":"https://fl2.moveonjoy.com/HALLMARK_CHANNEL/index.m3u8"
+    },
+    {
+      "title":"CNN International",
+      "video":"https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8"
+    },    
+    {
+      "title":"ABC News",
+      "video":"https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8"
+    },        
+    {
+      "title":"Fox",
+      "video":"https://apollo.production-public.tubi.io/live/ac-kdfw.m3u8"
+    },
+    {
+      "title":"BBC News Uk",
+      "video":"https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.mpd"
+    },    
+    {
+      "title":"BBC North America",
+      "video":"https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8"
+    },    
+    {
+      "title":"Caribbean Gospel TV",
+      "video":"https://5a1178b42cc03.streamlock.net/CGTV2024/CGTV2024/playlist.m3u8"
+    },
+    {
+      "title":"PBS Kids",
+      "video":"https://livestream.pbskids.org/out/v1/1e3d77b418ad4a819b3f4c80ac0373b5/est_124.m3u8"
+    },
+    {
+      "title":"Disney Channel",
+      "video":"https://fl5.moveonjoy.com/DISNEY_XD/index.m3u8"
+    },
+    {
+      "title":"History Channel",
+      "video":"https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8"
+    }
+  ]
+}
